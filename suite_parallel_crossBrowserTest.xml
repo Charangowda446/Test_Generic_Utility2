@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Suite">
+  <test name="Test_Chrome">
+  <parameter name="BROWSER" value="Chrome"></parameter>
+    <classes>
+      <class name="Tasks.CreateCampaignTest"/>
+      <class name="Tasks.CreateContactTest"/>
+    </classes>
+  </test> <!-- Test -->
+  
+  <test name="Test_Edge">
+  <parameter name="BROWSER" value="Edge"></parameter>
+    <classes>
+      <class name="Tasks.CreateCampaignTest"/>
+      <class name="Tasks.CreateContactTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

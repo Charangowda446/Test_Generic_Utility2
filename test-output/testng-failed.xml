@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="Tasks.CreateCampaignTestWithReporting">
+        <methods>
+          <include name="configAM"/>
+          <include name="configBM"/>
+          <include name="create"/>
+          <include name="configBC"/>
+          <include name="configBS"/>
+          <include name="deleteTest"/>
+          <include name="configAC"/>
+          <include name="configAS"/>
+        </methods>
+      </class> <!-- Tasks.CreateCampaignTestWithReporting -->
+      <class name="Tasks.CreateContactTestWithReporting">
+        <methods>
+          <include name="configAM"/>
+          <include name="configBM"/>
+          <include name="configBC"/>
+          <include name="configBS"/>
+          <include name="create"/>
+          <include name="delete"/>
+          <include name="configAC"/>
+          <include name="configAS"/>
+        </methods>
+      </class> <!-- Tasks.CreateContactTestWithReporting -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
